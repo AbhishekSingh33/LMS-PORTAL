@@ -10,6 +10,7 @@ export class AppError extends Error {
     }
 }
 
+
 // Error handler for async functions
 export const catchAsync = (fn) => {
     return (req, res, next) => {
